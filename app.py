@@ -17,7 +17,7 @@ CITY_MAP = {
 
 @st.cache_data
 def load_data():
-    orders = pd.read_csv("orders.csv", low_memory=False)
+    orders = pd.read_csv("orders.zip", low_memory=False)
     stores = pd.read_csv("stores.csv")
     exp = pd.read_csv("experiment_assignment.csv")
     rider_cost = pd.read_csv("cost_rider_by_hour.csv")
